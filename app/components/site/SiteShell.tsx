@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { PUBLIC_NAVIGATION, REVELATION_LINK } from '@/lib/navigation'
+import { POLICY_LINKS } from '@/lib/policies'
 import { createEmailHref } from '@/lib/site'
 import { DIVISIONS } from '@/lib/universe'
 import styles from './site-shell.module.css'
@@ -59,6 +60,14 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <p>Elsewhere</p>
             <a href={REVELATION_LINK.href}>Revelation ↗</a>
             <a href="/rss.xml">RSS</a>
+          </nav>
+          <nav aria-label="Help and policies">
+            <p>Help</p>
+            {POLICY_LINKS.map((item) => (
+              <Link href={item.href} key={item.href}>
+                {item.label}
+              </Link>
+            ))}
           </nav>
         </div>
       </footer>
