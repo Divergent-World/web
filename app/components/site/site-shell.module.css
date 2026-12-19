@@ -107,7 +107,7 @@
 .footerIdentity p:first-child { letter-spacing: 0.2em; }
 .footerIdentity > a { margin-top: 0.8rem; }
 .footerMap {
-  grid-template-columns: repeat(3, minmax(9rem, 1fr));
+  grid-template-columns: repeat(4, minmax(8rem, 1fr));
   gap: 2rem clamp(2rem, 5vw, 5rem);
 }
 

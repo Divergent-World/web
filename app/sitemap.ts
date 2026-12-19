@@ -1,6 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { CAREER_ROLES } from '@/lib/careers'
 import { NEWS } from '@/lib/news'
+import { POLICIES_UPDATED, POLICY_LINKS } from '@/lib/policies'
 import { absoluteUrl } from '@/lib/site'
 import { DIVISIONS } from '@/lib/universe'
 
@@ -32,5 +33,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  return [...fixedRoutes, ...companyRoutes, ...newsRoutes, ...careerRoutes]
+  const policyRoutes: MetadataRoute.Sitemap = POLICY_LINKS.map((link) => ({
+    url: absoluteUrl(link.href),
+    lastModified: new Date(`${POLICIES_UPDATED}T00:00:00.000Z`),
+    changeFrequency: 'yearly',
+    priority: 0.3,
+  }))
+
+  return [...fixedRoutes, ...companyRoutes, ...newsRoutes, ...careerRoutes, ...policyRoutes]
 }
