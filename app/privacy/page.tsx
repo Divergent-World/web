@@ -99,7 +99,7 @@ export default function PrivacyPage() {
           <section>
             <h2>Your choices.</h2>
             <ul>
-              <li>Delete your account in the app: Account, then Delete account. This permanently deletes your Divergent ID and profile.</li>
+              <li>Delete your account in the app: Account, then Delete account. This permanently deletes your Divergent ID and profile. Your email stays on our member list until you unsubscribe or ask us to remove it.</li>
               <li>Change your display name in the app.</li>
               <li>Unsubscribe from email with the link in any message.</li>
               <li>
